@@ -1,5 +1,6 @@
 * **[[Home|Home]]**
 * **[[Introduction to NKN|Introduction to NKN]]**
+* **[White Paper](https://www.nkn.org/doc/NKN_Whitepaper.pdf)**
 * **[[Technical Design Document|Technical Design Document]]**
   * [[Distributed Data Transmission Network (DDTN)|Tech Design Doc: Distributed Data Transmission Network (DDTN)]]
   * [[Proof of Relay (PoR)|Tech Design Doc: Proof of Relay (PoR)]]
