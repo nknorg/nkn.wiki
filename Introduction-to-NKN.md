@@ -3,14 +3,14 @@
 > A project aiming to rebuild the Internet that will be truly open,
   decentralized, dynamic, safe, shared and owned by the community.
 
-[![nkn.org](https://github.com/nknorg/nkn/blob/master/doc/introduction/img/nkn_logo.png)](https://nkn.org/)
+[![nkn.org](https://github.com/nknorg/nkn/wiki/img/nkn_logo.png)](https://nkn.org/)
 
 [https://nkn.org/](https://nkn.org/)
 
 Welcome to NKN! Watch a [2-minutes video of NKN
 concept](https://youtu.be/cT29i3-ImQk) to get started.
 
-[![NKN Introduction](https://github.com/nknorg/nkn/blob/master/doc/introduction/img/nkn_intro_video.png)](https://youtu.be/cT29i3-ImQk)
+[![NKN Introduction](https://github.com/nknorg/nkn/wiki/img/nkn_intro_video.png)](https://youtu.be/cT29i3-ImQk)
 
 ## Table of Contents
 
