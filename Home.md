@@ -18,3 +18,4 @@ Welcome to NKN wiki!
   * [[Proof of Relay (PoR)|Tech Design Doc: Proof of Relay (PoR)]]
   * [[Consensus and Blockchain|Tech Design Doc: Consensus and Blockchain]]
 * **[[NKN Golang Style Guide|NKN Golang Style Guide]]**
+* **[[Reading List|Reading List]]**
