@@ -5,7 +5,9 @@
 
 [![nkn.org](https://github.com/nknorg/nkn/wiki/img/nkn_logo.png)](https://nkn.org/)
 
-[https://nkn.org/](https://nkn.org/)
+Official Website: [https://nkn.org/](https://nkn.org/)
+
+Telegram: [https://t.me/nknorg](https://t.me/nknorg)
 
 Welcome to NKN wiki!
 
