@@ -81,6 +81,7 @@ The distance between two NKN addresses x and y is defined as
 dist(x, y) = min((x - y) mod 2^m, (y - x) mod 2^m)
 
 which satisfies the following conditions:
+
 * dist(x, y) >= 0
 * dist(x, y) = 0 if and only if x = y
 * dist(x, y) = dist(y, x)
@@ -172,6 +173,7 @@ NKN network is an open network. It is inevitable that nodes will join
 and leave the network at any time, with or without prior
 notification. To efficiently maintain the NKN network, each node
 locally maintains three lists:
+
 1. Its neighbors and their successors and predecessors. Successors and
 predecessors of neighbors are not required but will help recover
 topology quickly from failed nodes.
@@ -192,6 +194,7 @@ one other node that is already in the network. We provide bootstrap
 servers for this purpose while other sources can also be used. After
 getting in touch with at least one other node in the NKN network, it
 executes the following procedures:
+
 1. Ask for the latest block hash to compute its own NKN address x.
 2. Send messages to successor(x) and predecessor(x) to get its successor
 and predecessor.
@@ -210,6 +213,7 @@ neighbors. Notify these nodes to update neighbors.
 
 When a node wants to leave the NKN network, it executes the following
 procedures:
+
 1. Notify nodes that choose it as neighbors to update their neighbors
 by sending them its successor or predecessor.
 2. Notify its neighbors that it will no longer choose them as
@@ -229,6 +233,7 @@ new node.
 When a client wants to join the network, it first gets in touch with
 at least one node in the network, and executes the following
 procedures:
+
 1. Ask for the latest block hash to compute its own NKN address x.
 2. Send messages to successor(x) and predecessor(x) to get its two
 connected nodes and establish connections
