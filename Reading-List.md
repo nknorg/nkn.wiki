@@ -4,7 +4,7 @@
 
 * [How to Make Chord Correct](https://arxiv.org/pdf/1502.06461.pdf): As suggested by its name.
 
-* [HyCube: A distributed hash table based on a variable metric](https://link.springer.com/content/pdf/10.1007%2Fs12083-016-0455-2.pdf): Although we are not using HyCube structure, the introduction and related work section are really good (and importantly up to date) for people who would like an overview or survey of existing DHT systems.
+* [HyCube: A distributed hash table based on a variable metric](https://link.springer.com/content/pdf/10.1007%2Fs12083-016-0455-2.pdf): Although we are not using HyCube design, the introduction and related work section in this paper are really recommended (and importantly up to date) for people who would like an overview or survey of existing DHT systems.
 
 ## Verifiable Random Function (VRF)
 
