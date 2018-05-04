@@ -6,6 +6,8 @@
 
 * [HyCube: A distributed hash table based on a variable metric](https://link.springer.com/content/pdf/10.1007%2Fs12083-016-0455-2.pdf): Although we are not using HyCube design, the introduction and related work section in this paper are really recommended (and importantly up to date) for people who would like an overview or survey of existing DHT systems.
 
+* [Security Considerations for Peer-to-Peer Distributed Hash Tables](https://web.eecs.umich.edu/~zmao/eecs589/papers/p2pSec.pdf): A comprehensive security analysis of DHT.
+
 ## Verifiable Random Function (VRF)
 
 * [Verifiable Random Functions (VRFs)](https://www.cs.bu.edu/~goldbe/projects/vrf): We use VRF to generate unique, unpredictable and verifiable output.
