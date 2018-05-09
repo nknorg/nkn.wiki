@@ -8,6 +8,8 @@
 
 * [Security Considerations for Peer-to-Peer Distributed Hash Tables](https://web.eecs.umich.edu/~zmao/eecs589/papers/p2pSec.pdf): A comprehensive security analysis of DHT.
 
+* [The Impact of DHT Routing Geometry on Resilience and Proximity](https://www.conviva.com/wp-content/uploads/2017/09/The-Impact-of-DHT-Routing-Geometry-on-Resilience-and-Proximity.pdf): A comparison of different DHT geometry.
+
 ## Verifiable Random Function (VRF)
 
 * [Verifiable Random Functions (VRFs)](https://www.cs.bu.edu/~goldbe/projects/vrf): We use VRF to generate unique, unpredictable and verifiable output.
