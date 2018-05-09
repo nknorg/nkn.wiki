@@ -4,6 +4,8 @@
 
 * [How to Make Chord Correct](https://arxiv.org/pdf/1502.06461.pdf): As suggested by its name.
 
+* [A Survey and Comparison of Peer-to-Peer Overlay Network Schemes](http://snap.stanford.edu/class/cs224w-readings/lua04p2p.pdf): A pretty good (but a little bit old) survey of P2P overlay networks including most famous DHT.
+
 * [HyCube: A distributed hash table based on a variable metric](https://link.springer.com/content/pdf/10.1007%2Fs12083-016-0455-2.pdf): Although we are not using HyCube design, the introduction and related work section in this paper are really recommended (and importantly up to date) for people who would like an overview or survey of existing DHT systems.
 
 * [Security Considerations for Peer-to-Peer Distributed Hash Tables](https://web.eecs.umich.edu/~zmao/eecs589/papers/p2pSec.pdf): A comprehensive security analysis of DHT.
