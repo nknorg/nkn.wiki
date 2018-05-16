@@ -6,6 +6,7 @@
 - [Distributed Data Transmission Network (DDTN)](#distributed-data-transmission-network-ddtn)
 - [Proof of Relay (PoR)](#proof-of-relay-por)
 - [Consensus and Blockchain](#consensus-and-blockchain)
+- [Relay Path Validation](#relay-path-validation)
 
 # Overview
 
@@ -24,3 +25,5 @@ Finally, incentive distrubtion mechanism use game theory to encourage nodes to b
 # [[Proof of Relay (PoR)|Tech Design Doc: Proof of Relay (PoR)]]
 
 # [[Consensus and Blockchain|Tech Design Doc: Consensus and Blockchain]]
+
+# [[Relay Path Validation|Tech Design Doc: Relay Path Validation]]
