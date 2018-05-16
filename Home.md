@@ -17,5 +17,6 @@ Welcome to NKN wiki!
   * [[Distributed Data Transmission Network (DDTN)|Tech Design Doc: Distributed Data Transmission Network (DDTN)]]
   * [[Proof of Relay (PoR)|Tech Design Doc: Proof of Relay (PoR)]]
   * [[Consensus and Blockchain|Tech Design Doc: Consensus and Blockchain]]
+  * [[Relay Path Validation|Tech Design Doc: Relay Path Validation]]
 * **[[NKN Golang Style Guide|NKN Golang Style Guide]]**
 * **[[Reading List|Reading List]]**
