@@ -6,5 +6,7 @@
   * [[Proof of Relay (PoR)|Tech Design Doc: Proof of Relay (PoR)]]
   * [[Consensus and Blockchain|Tech Design Doc: Consensus and Blockchain]]
   * [[Relay Path Validation|Tech Design Doc: Relay Path Validation]]
+  * [[Verifiable Random Function (VRF)|Tech Design Doc: Verifiable Random Function (VRF)]]
+  * [[NKN Address Scheme|Tech Design Doc: NKN Address Scheme]]
 * **[[NKN Golang Style Guide|NKN Golang Style Guide]]**
 * **[[Reading List|Reading List]]**
