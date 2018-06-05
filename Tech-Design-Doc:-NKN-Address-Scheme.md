@@ -2,7 +2,9 @@ Nodes and clients have different scheme when choosing NKN address.
 
 ## Nodes
 
-Nodes are not allowed to choose NKN address freely to prevent address specific attack and also for load balancing. Instead, the NKN address of a node is computed deterministically
+It is important that NKN address of a node is random (or at least uniformly distributed and uncontrollable) for two reasons. First, it is hard for malicious nodes to choose specific NKN addresses. Being able to choose NKN address makes it easier for malicious nodes to attack the system as neighbors and routing are based on NKN addresses. Second, load is more balanced among nodes given random NKN addresses, effectively making the network more decentralized.
+
+To guarantee the randomness of NKN address and prevent malicious nodes from choosing specific NKN address, a unique, unpredictable, uncontrollable yet still verifiable function is used to generate NKN address when a node joins NKN network. We choose the hash of public IP address and latest block hash at the time of node joining
 
 Node NKN address = hash(Node public IP address, latest block hash)
 
