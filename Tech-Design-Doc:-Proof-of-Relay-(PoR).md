@@ -244,7 +244,7 @@ metadata. The hash value of metadata and signature is session ID.
 
 Session based transmission can reduce the average overhead of each
 packet significantly. Each packet only needs to contains a header
-includes the following:
+which includes the following:
 
 * Session ID
 * Direction (Owner → Destination or Destination → Owner)
