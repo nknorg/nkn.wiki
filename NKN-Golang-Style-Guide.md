@@ -129,6 +129,6 @@ if err != nil {
 
 <h4 id="others">9. others</h4> 
 
-**[rule 9-1] Keep code to 80 columns.**  
+**[rule 9-1] Make sure your code in one line at most 120 columns.**  
 **[rule 9-2] Use 4-space tabs**  
 **[rule 9-3] Must not use magic number.**  
