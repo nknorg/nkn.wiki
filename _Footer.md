@@ -1,1 +1,1 @@
-NKN Labs, Inc.
+NKN Labs
