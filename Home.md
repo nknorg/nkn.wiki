@@ -21,4 +21,5 @@ Welcome to NKN wiki!
   * [[Verifiable Random Function (VRF)|Tech Design Doc: Verifiable Random Function (VRF)]]
   * [[NKN Address Scheme|Tech Design Doc: NKN Address Scheme]]
 * **[[NKN Golang Style Guide|NKN Golang Style Guide]]**
+* **[[JsonRPC API Reference|JsonRPC API Reference]]**
 * **[[Reading List|Reading List]]**
