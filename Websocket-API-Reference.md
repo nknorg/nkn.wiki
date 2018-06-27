@@ -57,7 +57,6 @@ The syntax '-->' indicates data sent to Server, and '<--' indicates data sent to
 | code  | message              | description |
 |-------|----------------------|-------------|
 |0      |"SUCCESS"             | -           |
-| 32601 |"Method not found"    |"The called method was not found on the server."|
 | 41001 |"SESSION EXPIRED"     | -           |
 | 41002 |"SERVICE CEILING"     | -           |
 | 41003 |"ILLEGAL DATAFORMAT"  | -           |
