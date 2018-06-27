@@ -45,7 +45,7 @@ The syntax '-->' indicates data sent to Server, and '<--' indicates data sent to
 <-- {
 		"Action":"getblock",
 		"Error":44004,
-		"Desc":"UNKNOWN BLOCK",
+		"Desc":"UNKNOWN HASH",
 		"Result": null,
 		"Version":"1.0.0"
 	}
@@ -68,14 +68,13 @@ The syntax '-->' indicates data sent to Server, and '<--' indicates data sent to
 | 43002 |"INVALID ASSET"       | -           |
 | 43003 |"INVALID BLOCK"       | -           |
 | 43004 |"INVALID HASH"        | -           |
-| 43005 |"UNKNOWN TRANSACTION" | -           |
-| 44001 |"UNKNOWN ASSET"       | -           |
-| 44002 |"UNKNOWN BLOCK"       | -           |
+| 43005 |"INVALID VERSION"     | -           |
+| 44001 |"UNKNOWN TRANSACTION" | -           |
+| 44002 |"UNKNOWN ASSET"       | -           |
 | 44003 |"UNKNOWN BLOCK"       | -           |
-| 44004 |"INVALID VERSION"     | -           |
+| 44004 |"UNKNOWN HASH"        | -           |
 | 45001 |"INTERNAL ERROR"      | -           |
 | 47001 |"SMARTCODE EXEC ERROR"| -           |
-
 
 <h3 id="apis">3. APIs</h3>
 
