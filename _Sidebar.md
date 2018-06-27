@@ -10,4 +10,5 @@
   * [[NKN Address Scheme|Tech Design Doc: NKN Address Scheme]]
 * **[[NKN Golang Style Guide|NKN Golang Style Guide]]**
 * **[[JsonRPC API Reference|JsonRPC API Reference]]**
+* **[[Websocket API Reference|Websocket API Reference]]**
 * **[[Reading List|Reading List]]**
