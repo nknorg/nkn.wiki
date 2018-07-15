@@ -191,7 +191,7 @@ Get session amount of websocket.
 		"Addr":    "127.0.0.1:30002"
 	}
 <-- {
-		"Action":"heartbeat",
+		"Action":"getsessioncount",
 		"Error":0,
 		"Desc":"SUCCESS",
 		"Result":1,
