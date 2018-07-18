@@ -1,6 +1,6 @@
 ## Distributed Hash Table (DHT)
 
-* [Chord: A Scalable Peer-to-peer Lookup Service for Internet Applications](www.cc.gatech.edu/classes/AY2007/cs7260_spring/papers/chord.pdf): Beautiful and brilliant. Our topology is mostly based on Chord.
+* [Chord: A Scalable Peer-to-peer Lookup Service for Internet Applications](https://www.cc.gatech.edu/classes/AY2007/cs7260_spring/papers/chord.pdf): Beautiful and brilliant. Our topology is mostly based on Chord.
 
 * [How to Make Chord Correct](https://arxiv.org/pdf/1502.06461.pdf): As suggested by its name.
 
