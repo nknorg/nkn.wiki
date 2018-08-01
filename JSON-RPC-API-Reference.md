@@ -1,4 +1,4 @@
-# JsonRPC API Reference
+# JSON-RPC API Reference
 
 Here are some APIs to communicate with blockchain. These APIs are Compatible with [JSON-RPC 2.0](https://www.jsonrpc.org/specification).
 
@@ -250,13 +250,13 @@ Get a transaction by hash.
 
 * <h4 id="getwsaddr">getwsaddr</h4>
 
-Get a websocket address.
+Get the websocket address for a client to connect. The address param should be the client NKN address (identifier.pubkey)
 
 ```
 --> {
 		"jsonrpc": "2.0",
 		"method":  "getwsaddr",
-		"params": {"address":"NfyorGQHVBVHGSmg4XGPfCLmxPkRrwJkSu"},
+		"params": {"address":"identifier.pubkey"},
 		"id": 1
 	}
 <-- {
