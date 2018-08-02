@@ -12,7 +12,10 @@ Here are some APIs to communicate with blockchain.
 	* [gettransaction](#gettransaction)
 	* [heartbeat](#heartbeat)
 	* [getsessioncount](#getsessioncount)
+	* [setClient](#setclient)
+	* [sendPacket](#sendpacket)
 4. [notice](#notice)
+	* [receivePacket](#receivepacket)
 	* [updateSigChainBlockHash](#updateSigChainBlockHash)
 
 ## Details
@@ -199,9 +202,60 @@ Get session amount of websocket.
 	}
 ```
 
+* <h4 id="setclient">setClient</h4>
+
+Register a client. Note that a client should call [getwsaddr](https://github.com/nknorg/nkn/wiki/JSON-RPC-API-Reference#getwsaddr) to get the node it should register with. If a client tries to register with other nodes, an error will be returned.
+
+```
+--> {
+		"Action":  "setClient",
+		"Addr":    "anything.pubkey"
+	}
+<-- {
+		"Action": "setClient",
+		"Error": 0,
+		"Desc": "SUCCESS",
+		"Result": nil,
+		"Version": "1.0.0"
+	}
+```
+
+* <h4 id="sendpacket">sendPacket</h4>
+
+Send a packet to destination NKN client. Destination NKN address should be a client NKN address in the form of "identifier.pubkey". Signature can be an empty string for now, but will need to be a valid signature of packet signed by client private key.
+
+```
+--> {
+		"Action":  "sendPacket",
+		"Dest":    "destination client nkn address",
+		"Payload":    "hello world",
+		"Signature":    "",
+	}
+<-- {
+		"Action": "sendPacket",
+		"Error": 0,
+		"Desc": "SUCCESS",
+		"Result": nil,
+		"Version": "1.0.0"
+	}
+```
+
+* <h4 id="receivepacket">receivePacket</h4>
+
+Push a packet to client. Digest can be ignored for now, but will need to be signed using client private key in the future.
+
+```
+<-- {
+		"Action": "receivePacket",
+		"Src": "source client NKN address",
+		"Payload": "hello world",
+		"Digest": "fe5731ccaa605877306f4fde82c8b2d39f78fa22ff33f87bb818ffddbad7dd64",
+	}
+```
+
 * <h4 id="updateSigChainBlockHash">updateSigChainBlockHash</h4>
 
-Update sigchain block hash.
+Push latest block hash to client. Clients will need this in the future when sending packets.
 
 ```
 <-- {
