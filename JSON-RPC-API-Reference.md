@@ -250,7 +250,7 @@ Get a transaction by hash.
 
 * <h4 id="getwsaddr">getwsaddr</h4>
 
-Get the websocket address for a client to connect. The address param should be the client NKN address (identifier.pubkey)
+Get the websocket address for a client to connect. The address param should be the client NKN address in the form of "identifier.pubkey". Returned result should be concatenated with "ws://" or "wss://" to get the full websocket address to connect.
 
 ```
 --> {
