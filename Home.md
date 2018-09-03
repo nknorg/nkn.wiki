@@ -24,4 +24,5 @@ Welcome to NKN wiki!
 * **[[JSON-RPC API Reference|JSON-RPC API Reference]]**
 * **[[Websocket API Reference|Websocket API Reference]]**
 * **[[NKN Client Protocol|NKN Client Protocol]]**
+* **[[Wallet Standard of NKN|Wallet Standard of NKN]]**
 * **[[Reading List|Reading List]]**
