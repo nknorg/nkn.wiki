@@ -12,4 +12,5 @@
 * **[[JSON-RPC API Reference|JSON-RPC API Reference]]**
 * **[[Websocket API Reference|Websocket API Reference]]**
 * **[[NKN Client Protocol|NKN Client Protocol]]**
+* **[[Wallet-standard-of-NKN|Wallet-standard-of-NKN]]**
 * **[[Reading List|Reading List]]**
