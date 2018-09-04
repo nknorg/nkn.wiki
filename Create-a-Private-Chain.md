@@ -17,8 +17,6 @@ Start a bootstrap node by creating a network
 $ ./nknd -c
 ```
 
-# Create a Private Chain
-
 Start other nodes by joining the network
 
 ```shell
