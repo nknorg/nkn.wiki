@@ -13,4 +13,6 @@
 * **[[Websocket API Reference|Websocket API Reference]]**
 * **[[NKN Client Protocol|NKN Client Protocol]]**
 * **[[NKN Wallet Specification|NKN Wallet Specification]]**
+* Tutorial
+  * [[Create a Private Chain|Create a Private Chain]]
 * **[[Reading List|Reading List]]**
