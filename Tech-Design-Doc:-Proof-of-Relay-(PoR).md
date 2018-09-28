@@ -96,7 +96,7 @@ to verify the validity of a signature chain, while no one can forge or
 modify a valid signature chain without controlling (have private keys)
 all nodes in the route.
 
-Signature chain cannot be forked because each element contains the NKN
+Signature chain cannot be forged because each element contains the NKN
 address and public key of the next node. If a node on the route is
 malicious and removes or modifies some previous elements on the chain
 when generating his signature, the chain is no longer
