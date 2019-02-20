@@ -3,7 +3,7 @@
 ## Consensus Protocol
 
 Consensus is achieved among nodes using the Major Vote Cellular
-Automata (MVCA) algorithm as described in our whitepaper. MVCA is
+Automata (MOCA) algorithm as described in our whitepaper. MOCA is
 efficient in both time and message count as only a few iterations of
 communications between neighbors are needed to reach consensus, as
 shown in the whitepaper.
