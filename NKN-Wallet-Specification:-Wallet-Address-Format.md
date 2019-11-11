@@ -24,7 +24,7 @@ SHA256 hash twice with (Prefix + Uint160), retain lowest 32bits
 As part [#1](#wallet-address-format-as-below) definition, the valid address range (without consider `Checksum`) should be:
 
 |  | Minimal | Maximum |
-| ------ | ------ | ------ |
+| ------ | ------ | -------- |
 | Expr | `(0x2b825<<192) \| (0^160)<<32 \| 0^32` | `(0x2b825<<192) \| ((1<<160)-1)<<32 \| (1<<32)-1` |
 | Hex | 0x2b8250000000000...00000000000000L | 0x2b825ffffffffffff...ffffffffffffffffffffL |
 | Base58 | NKNBV71h5oUBjknMHPikPU7nraw9KtkegU1m | NKNaphzoP6BNCdbnRUkAinbv8NZeaqTtGJL6 |
