@@ -40,6 +40,10 @@ As part [#1](#wallet-address-format-as-below) definition, the valid address rang
 ## Convertor Example
 https://github.com/nknorg/nkn/blob/master/util/pubkey2addr/pubkey2addr.go#L12
 ```
+go run util/pubkey2addr/pubkey2addr.go 1111111122222222333333334444444455555555666666667777777788888888
+NKNRyqyBLzghJWGwogJTKNFM5WUnoqopiTYV
+```
+```
 if pk, err := hex.DecodeString(pubkeyHexStr); err == nil {
 	if err = crypto.CheckPublicKey(pk); err == nil {
 		if redeemHash, err := program.CreateProgramHash(pk); err == nil {
