@@ -31,21 +31,20 @@ As part [#1](#wallet-address-format-as-below) definition, the valid address rang
 
 ## Process of convert public Key to wallet address
 1. publicKey
-2. [commpress publicKey](https://github.com/nknorg/nkn/blob/v0.9/vm/contract/contractBuilder.go#L41)
-3. [generated `RedeemScript vmCode`](https://github.com/nknorg/nkn/blob/v0.9/vm/contract/contractBuilder.go#L45)
-4. [sha256 & ripemd160 RedeemScript got 160bits Hash](https://github.com/nknorg/nkn/blob/v0.9/vm/contract/contractBuilder.go#L107)
-5. [calc `Checksum` of (`Prefix` + `160 bits Hash`)](https://github.com/nknorg/nkn/blob/v0.9/common/uint160.go#L101)
-6. [append `Checksum`](https://github.com/nknorg/nkn/blob/v0.9/common/uint160.go#L102)
-8. [base58.encode](https://github.com/nknorg/nkn/blob/v0.9/common/uint160.go#L106)
+3. [generated `RedeemScript vmCode`](https://github.com/nknorg/nkn/blob/ce40e7b2262e8d83d96f75b1bac203eb44aa5512/program/program.go#L125)
+4. [sha256 & ripemd160 RedeemScript got 160bits Hash](https://github.com/nknorg/nkn/blob/ce40e7b2262e8d83d96f75b1bac203eb44aa5512/common/common.go#L21)
+5. [calc `Checksum` of (`Prefix` + `160 bits Hash`)](https://github.com/nknorg/nkn/blob/ce40e7b2262e8d83d96f75b1bac203eb44aa5512/common/uint160.go#L100)
+6. [append `Checksum`](https://github.com/nknorg/nkn/blob/ce40e7b2262e8d83d96f75b1bac203eb44aa5512/common/uint160.go#L101)
+8. [base58.encode](https://github.com/nknorg/nkn/blob/ce40e7b2262e8d83d96f75b1bac203eb44aa5512/common/uint160.go#L105)
 
 ## Convertor Example
-https://github.com/nknorg/nkn/blob/v0.9/util/pubkey2addr.go
+https://github.com/nknorg/nkn/blob/master/util/pubkey2addr/pubkey2addr.go#L12
 ```
-    if k, err = hex.DecodeString(key); err == nil {
-	if pk, err = crypto.DecodePoint(k); err == nil {
-		if redeemHash, err = contract.CreateRedeemHash(pk); err == nil {
+if pk, err := hex.DecodeString(pubkeyHexStr); err == nil {
+	if err = crypto.CheckPublicKey(pk); err == nil {
+		if redeemHash, err := program.CreateProgramHash(pk); err == nil {
 			return redeemHash.ToAddress()
 		}
 	}
-    }
+}
 ```
