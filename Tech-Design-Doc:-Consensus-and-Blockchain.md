@@ -68,7 +68,7 @@ threshold. Let t be the threshold in unit of largest possible
 signature value, and the signature is distributed uniformly from 0 to
 the largest value. The probability that all last signature are above
 the threshold is (1 - t)^L, where L is the number of signature
-chain. We need (1 - t)^L < e where e is small enough. For small t we
+chains. We need (1 - t)^L < e where e is small enough. For small t we
 have t > - (log e) / L. We choose t = - (log e) / L to minimize the
 number of candidates. L can be estimated from the average number of
 signature chains in a number of previous blocks.
