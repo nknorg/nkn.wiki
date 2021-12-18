@@ -6,7 +6,7 @@ Each client has a unique and permanent NKN address, consists of an arbitrary str
 
 Note that all communications with nodes use the pre-hash raw string "anything.public" for client NKN address.
 
-~~Currently the key pair is generated with p256r1 curve, but we plan to move to ed25519 soon.~~
+~~Currently the key pair is generated with p256r1 curve, but we plan to move to ed25519 soon.~~  The cryptographic scheme used is based on the [ed25519 twisted Edwards' curve](https://en.wikipedia.org/wiki/EdDSA).
 
 # Connect to node
 
