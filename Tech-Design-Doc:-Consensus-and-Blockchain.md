@@ -10,7 +10,7 @@ shown in the whitepaper.
 
 Information required for consensus (e.g. next block) is sent to all
 participating nodes at the beginning of the consensus through a
-gossip-like protocol that takes up to O(logN) time, which is the main
+gossip-like protocol that takes up to **O(logN)** time, which is the main
 time cost for consensus process. Such time can be reduced to
 **O(logN/logk)** by having up to k times more neighbors similar to
 Kademlia DHT as we may implement in our future version.
@@ -64,12 +64,12 @@ than a threshold. If the last signature is smaller than the threshold,
 the node sends out the signature chain to the network as a candidate
 for the lowest last signature. The threshold is chosen so that with
 high probability, the lowest last signature is smaller than the
-threshold. Let t be the threshold in unit of largest possible
+threshold. Let **t** be the threshold in unit of largest possible
 signature value, and the signature is distributed uniformly from 0 to
 the largest value. The probability that all last signature are above
-the threshold is (1 - t)^L, where L is the number of signature
-chains. We need (1 - t)^L < e where e is small enough. For small t we
-have t > - (log e) / L. We choose t = - (log e) / L to minimize the
+the threshold is **(1 - t)^L**, where L is the number of signature
+chains. We need **(1 - t)^L < e** where e is small enough. For small t we
+have **t > - (log e) / L**. We choose **t = - (log e) / L** to minimize the
 number of candidates. L can be estimated from the average number of
 signature chains in a number of previous blocks.
 
