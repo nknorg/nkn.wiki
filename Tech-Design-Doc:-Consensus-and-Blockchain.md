@@ -12,7 +12,7 @@ Information required for consensus (e.g. next block) is sent to all
 participating nodes at the beginning of the consensus through a
 gossip-like protocol that takes up to O(logN) time, which is the main
 time cost for consensus process. Such time can be reduced to
-O(logN/logk) by having up to k times more neighbors similar to
+**O(logN/logk)** by having up to k times more neighbors similar to
 Kademlia DHT as we may implement in our future version.
 
 The consensus algorithm can be implemented by an event-driven protocol
