@@ -51,7 +51,7 @@ successor((x + 2^i) mod 2^m), 0 <= i < m
 
 and
 
-{y | x is a successor of y}
+{y | x is a neighbor of y}
 
 Since not all NKN addresses are assigned to nodes, some neighbors above point to the same node. It is worth mentioning that neighbors are defined to be symmetric such that if y is a neighbor of x, x is also a neighbor of y. The expected number of neighbors of a node is O(log(N)).
 
