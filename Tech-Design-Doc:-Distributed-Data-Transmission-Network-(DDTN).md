@@ -113,4 +113,4 @@ Each node periodically sends keepalive messages to its neighbors. When a node re
 
 ### Stabilize
 
-Periodically, node asks its successors/predecessors/neighbors for the predecessor of its successor and the successor of its predecessor to make sure the topology is correct.
+Periodically, a node asks its successors/predecessors/neighbors for the predecessor of its successor and the successor of its predecessor to make sure the topology is correct.
