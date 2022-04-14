@@ -1,4 +1,4 @@
-## Standard JSON-format wallat
+## Standard JSON-format wallet
 ```
 {
 	"PasswordHash":"",
