@@ -14,7 +14,7 @@
 
 `PasswordHash`  the hash of passwordkey. It's used to check whether the passwordkey is correct or not.  
 `IV` Initialization Vector of AES-CBC encryption algorithm.  
-`MasterKey` a key encrypted by passwordkey. It's used to encrypt privatekey of ecdsa.  
+`MasterKey` a key encrypted by passwordkey. It's used to encrypt privatekey of EdDSA.  
 `Version` the version of this wallet.  
 `Address` the base58 encoded address of this wallet. It's generated from ProgramHash.  
 `ProgramHash` the hash of signature script contract. It's generated from signature script.  
