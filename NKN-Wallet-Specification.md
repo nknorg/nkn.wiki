@@ -1,3 +1,5 @@
+The scheme described in this page is outdated. Please refer to [v2 wallet scheme](https://docs.nkn.org/docs/wallet-json-format) for current wallet scheme.
+
 ## Standard JSON-format wallet
 ```
 {
@@ -32,7 +34,7 @@ Output: wallet.dat
 4. IV <- random_number(16)
 5. MasterKey <- aes_cbc_enc256(MasterKeyUnencrypted, PasswordKey, IV)
 6. PrivateKeyEncrypted <- aes_cbc_enc256(privatekey, MasterKeyUnencrypted, IV)
-7. SignatureScript <- {0x21||encoding_point(publickey)||0xAC}
+7. SignatureScript <- {0x20||encoding_point(publickey)||0xAC}
 8. ProgramHash <- ripemd160(sha256(SignatureScript))
 9. Address <-base58check_encode(53||ProgramHash||sha256(sha256(53||ProgramHash))[0:4]) 
 10. ContractData <- {SignatureScript||00||ProgramHash||ripemd160(sha256(encoding_point(publickey)))
