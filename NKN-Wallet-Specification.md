@@ -51,6 +51,6 @@ Output: wallet.dat
 `base58check_encode(msg)` Base58Check encoding algorithm.  
 
 
-## Implementation
+## Implementations
 
-[https://github.com/nknorg/nkn/tree/master/vault](https://github.com/nknorg/nkn/tree/master/vault)
+ [https://github.com/nknorg/nkn/tree/master/vault](https://github.com/nknorg/nkn/tree/master/vault)
