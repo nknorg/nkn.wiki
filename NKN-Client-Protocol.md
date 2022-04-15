@@ -2,7 +2,7 @@ NKN client can be written in any language as long as the following protocol is i
 
 # Client NKN address
 
-Each client has a unique and permanent NKN address, consists of an arbitrary string and a public key, see more at https://github.com/nknorg/nkn/wiki/Tech-Design-Doc%3A-NKN-Address-Scheme#clients
+Each client has a unique and permanent NKN address, which consists of an arbitrary string and a public key, see more at https://github.com/nknorg/nkn/wiki/Tech-Design-Doc%3A-NKN-Address-Scheme#clients
 
 Note that all communications with nodes use the pre-hash raw string "anything.public" for client NKN address.
 
