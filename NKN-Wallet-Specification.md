@@ -53,4 +53,5 @@ Output: wallet.dat
 
 ## Implementations
 
- [https://github.com/nknorg/nkn/tree/master/vault](https://github.com/nknorg/nkn/tree/master/vault)
+ * [official implementation in Golang](https://github.com/nknorg/nkn/tree/master/vault)
+ * [unofficial implementation in raku](https://github.com/grondilu/nkn-raku/blob/main/lib/NKN/Wallet.rakumod)
