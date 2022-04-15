@@ -1,4 +1,4 @@
-The scheme described in this page is outdated. Please refer to [v2 wallet scheme](https://docs.nkn.org/docs/wallet-json-format) for current wallet scheme.
+**The scheme described in this page is outdated. Please refer to [v2 wallet scheme](https://docs.nkn.org/docs/wallet-json-format) for current wallet scheme.**
 
 ## Standard JSON-format wallet
 ```
